@@ -1,0 +1,65 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - separator [ref=e3]
+    - iframe [ref=e8]:
+      - generic [ref=f2e2]:
+        - generic [ref=f2e3]:
+          - checkbox "I'm not a robot" [ref=f2e7]
+          - generic [ref=f2e10]: I'm not a robot
+        - generic [ref=f2e11]:
+          - generic [ref=f2e14]: reCAPTCHA
+          - generic [ref=f2e15]:
+            - link "Privacy" [ref=f2e16] [cursor=pointer]:
+              - /url: https://www.google.com/intl/en/policies/privacy/
+            - text: "-"
+            - link "Terms" [ref=f2e17] [cursor=pointer]:
+              - /url: https://www.google.com/intl/en/policies/terms/
+    - separator [ref=e9]
+    - generic [ref=e10]:
+      - text: About this page
+      - text: Our systems have detected unusual traffic from your computer network. This page checks to see if it's really you sending the requests, and not a robot.
+      - link "Why did this happen?" [ref=e11] [cursor=pointer]:
+        - /url: "#"
+      - generic [ref=e12]:
+        - text: "IP address: 185.146.112.44"
+        - text: "Time: 2026-03-20T08:37:57Z"
+        - text: "URL: https://www.google.com/search?q=iphone+11&sca_esv=3d0acf0c92308fb4&source=hp&ei=Xge9aaKfGIKii-gP4pWeyAM&iflsig=AFdpzrgAAAAAab0Vblg0xf09xfbGD4wXQDNH8ufu7Pl5&ved=0ahUKEwiixsDNia6TAxUC0QIHHeKKBzkQ4dUDCCA&uact=5&oq=iphone+11&gs_lp=Egdnd3Mtd2l6IglpcGhvbmUgMTFIGlAAWABwAHgAkAEAmAEAoAEAqgEAuAEDyAEA-AEBmAIAoAIAmAMAkgcAoAcAsgcAuAcAwgcAyAcAgAgA&sclient=gws-wiz&sei=ZAe9aZiUHMKH7NYPpYbRqAw"
+  - iframe [active] [ref=e16]:
+    - dialog [ref=f5e3]:
+      - generic [ref=f5e4]:
+        - generic [ref=f5e7]:
+          - text: Select all squares with
+          - strong [ref=f5e8]: traffic lights
+          - generic [ref=f5e9]: If there are none, click skip
+        - table [ref=f5e12]:
+          - rowgroup [ref=f5e13]:
+            - row [ref=f5e14]:
+              - button [ref=f5e15]
+              - button [active] [ref=f5e18]
+              - button [ref=f5e22]
+              - button [ref=f5e25]
+            - row [ref=f5e28]:
+              - button [ref=f5e29]
+              - button [ref=f5e32]
+              - button [ref=f5e35]
+              - button [ref=f5e38]
+            - row [ref=f5e41]:
+              - button [ref=f5e42]
+              - button [ref=f5e45]
+              - button [ref=f5e48]
+              - button [ref=f5e51]
+            - row [ref=f5e54]:
+              - button [ref=f5e55]
+              - button [ref=f5e58]
+              - button [ref=f5e61]
+              - button [ref=f5e64]
+      - generic [ref=f5e70]:
+        - generic [ref=f5e71]:
+          - button "Get a new challenge" [ref=f5e73] [cursor=pointer]
+          - button "Get an audio challenge" [ref=f5e75] [cursor=pointer]
+          - button "Help" [ref=f5e77] [cursor=pointer]
+        - button "Next" [ref=f5e79] [cursor=pointer]
+```
